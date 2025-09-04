@@ -1,0 +1,82 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+display: flex;
+justify-content: space-around;/*Aliniacion del eje principal*/
+align-items: center; /*Aliniacion del eje secundario*/
+}
+
+
+.logo {
+    width: 120px;
+}
+
+.navLink{
+    text-decoration: none; /*Quitar el subrayado*/
+    color: black;/*Color de texto*/
+    font-size: 19px;/*Tamaño de texto*/
+
+    transition: 0.3s;/*Duracion del efecto*/
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.navLink:hover{
+    background-color: rgb(226, 66, 66);
+    transition: 0.3s;
+}
+
+.banner{
+    min-height: 200px;
+    text-align: center;
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.beige {
+    background-color: beige;
+}
+.light{
+    background-color: bisque;
+}
+
+.parrafo{
+    font-size: 18px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.foto{
+    width: 400px;
+    border-radius: 10px;
+}
+
+.boton{
+    text-decoration: none;
+    color: white;
+    background-color: darkred;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.boton:hover{
+    background-color: black;
+    transition: 0.3s;
+}
+
+.pie{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: beige;
+}
